@@ -1,6 +1,6 @@
 # Hi, I'm Varun
 
-Computer science undergraduate at **Virginia Tech** (B.S. expected May 2027, minors in Mathematics and Finance). I work on reinforcement learning for optimal execution: how a large order should be traded when trading moves the price, and how to tell a real result from a lucky training run.
+Computer science undergraduate at **Virginia Tech** (B.S. expected May 2027, minor in Mathematics). I work on reinforcement learning for optimal execution: how a large order should be traded when trading moves the price, and how to tell a real result from a lucky training run.
 
 > How do frictions at the level of a single order aggregate into risk at the level of a market, and how should execution systems be built to be robust to them?
 
