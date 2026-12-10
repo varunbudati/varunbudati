@@ -20,7 +20,7 @@ N. C. Udenze, **V. Budati**, I. F. Ogbonnaya-Ogburu · SIGCSE TS 2026
 - **[MACD strategy visualizer](https://github.com/varunbudati/MACD-Trading-Strategy-Visualizer)**: momentum signals and backtests on historical stock data
 - **[TailorMyResume](https://github.com/varunbudati/TailorMyResume)**: a local web app that tailors a LaTeX resume to a job description with an LLM; keys and data stay on your machine
 - **[Zetamac analyzer](https://github.com/varunbudati/Zetamac-analyzer-webextension)**: a Chrome extension that logs Zetamac arithmetic sessions to Obsidian, with a progress dashboard
-- **[DeskyPet](https://github.com/varunbudati/DeskyPet)**: free desktop cat pets for Windows that walk, nap and ride along with your windows
+- **[DeskyPet](https://github.com/varunbudati/DeskyPet)**: free desktop cat pets for Windows, macOS and Linux that walk, nap and ride along with your windows
 - **[SafeNight](https://github.com/varunbudati/HackViolet26)**: a HackViolet 2026 safety app for nights out
 
 ## Toolbox
